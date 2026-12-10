@@ -1,1 +1,1 @@
-{"_last": {"XAUUSDT": 1796840100000.0, "SOLUSDT": 1796840100000.0}, "SOLUSDT": null, "XAUUSDT": null}
+{"_last": {"XAUUSDT": 1796888700000.0, "SOLUSDT": 1796887800000.0}, "SOLUSDT": {"dir": -1, "entry": 60.96, "sl": 61.524561112903335, "tp": 59.830877774193326, "t": 1796876100000.0, "signals": ["ema_trend", "pin_bar", "fvg"]}, "XAUUSDT": null}
