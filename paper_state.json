@@ -1,1 +1,1 @@
-{"_last": {"XAUUSDT": 1796888700000.0, "SOLUSDT": 1796887800000.0}, "SOLUSDT": {"dir": -1, "entry": 60.96, "sl": 61.524561112903335, "tp": 59.830877774193326, "t": 1796876100000.0, "signals": ["ema_trend", "pin_bar", "fvg"]}, "XAUUSDT": null}
+{"_last": {"XAUUSDT": 1796949000000.0, "SOLUSDT": 1796949000000.0}, "SOLUSDT": {"dir": 1, "entry": 58.23, "sl": 57.72095907718531, "tp": 59.24808184562937, "t": 1796943600000.0, "signals": ["rsi", "volume", "engulfing", "pin_bar"]}, "XAUUSDT": null}
