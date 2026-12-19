@@ -1,1 +1,1 @@
-{"_last": {"XAUUSDT": 1797629400000.0, "SOLUSDT": 1797693300000.0}, "SOLUSDT": null, "XAUUSDT": null}
+{"_last": {"XAUUSDT": 1797629400000.0, "SOLUSDT": 1797706800000.0}, "SOLUSDT": {"dir": 1, "entry": 59.51, "sl": 59.09400886737095, "tp": 60.34198226525808, "t": 1797701400000.0, "signals": ["bollinger", "volume", "pin_bar"]}, "XAUUSDT": null}
